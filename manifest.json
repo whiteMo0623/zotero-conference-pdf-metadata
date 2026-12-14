@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
   "name": "会议论文自动识别",
-  "version": "1.0.3",
-  "description": "识别新导入的会议论文 PDF，并将核实的会议简称和年份写入 Zotero。",
+  "version": "1.0.6",
+  "description": "识别新导入的会议论文 PDF，并从有明确关联的预印本补全正式出版信息。",
   "applications": {
     "zotero": {
       "id": "conference-pdf-metadata@codex.local",

@@ -1,5 +1,6 @@
 .DS_Store
 /dist/
+/back_up/
 *.xpi
 __pycache__/
 *.py[cod]
